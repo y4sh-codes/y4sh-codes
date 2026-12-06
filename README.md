@@ -31,7 +31,7 @@
 
 ## Featured Projects
 
-| **context0 Protocol** | 🤖 **Lopt (Deepfake Detector)** | 📚 **DSA & Competitive** |
+| **context0 Protocol** | 🤖 **Lopt (Deepfake Detector)** | **DSA & Competitive** |
 | :--- | :--- | :--- |
 | **Web3 & Local AI:** Decentralized memory protocol, leveraging blockchain and edge computing. | **AI/ML:** Advanced classification framework for deepfake detection, built with PyTorch. | **Algorithms:** Comprehensive repository of optimized Data Structures and Algorithm solutions in C++ & Python. |
 | [Repo Link](https://github.com/y4sh-codes/context0) | [Repo Link](https://github.com/y4sh-codes/Lopt) | [Repo Link](https://github.com/y4sh-codes/DSA) |
